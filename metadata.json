@@ -1,0 +1,6 @@
+{
+  "name": "RoadGuardian AI",
+  "description": "Agentic AI Golden Hour Emergency Response Platform",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
