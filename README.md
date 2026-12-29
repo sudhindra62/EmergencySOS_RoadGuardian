@@ -1,9 +1,17 @@
-# RoadGuardian AI
+# EmergencySOS — RoadGuardian
 ### Autonomous 10-Agent Golden Hour Emergency Response Platform
 
-> India's first agentic emergency operating system engineered to shrink highway crash coordination delays from 45 minutes to under 12 minutes—preserving human lives inside the critical "Golden Hour".
+After a road accident, the hardest part often isn't finding a map pin — it's turning scattered information into fast, coordinated action while stress is high and seconds matter.
 
----
+**EmergencySOS (RoadGuardian)** is an **agentic AI web platform** built in **React and TypeScript** designed to automate accident-response workflows, pairing predictive analytics with multi-agent coordination to speed up emergency assistance.
+India's first agentic emergency operating system engineered to shrink highway crash coordination delays from 45 minutes to under 12 minutes—preserving human lives inside the critical "Golden Hour".
+
+
+## Core Idea
+- **Automated triage over manual steps:** Reduces how much coordination a panicked bystander or victim has to do manually.
+- **Multi-agent workflow orchestration:** Splits incident handling into focused steps (assessing context, structuring alerts, and surfacing immediate response actions).
+- **Predictive insights:** Supports prioritization and faster response guidance directly in the browser.
+
 
 ## 🚀 Key Innovation Highlights
 
@@ -13,11 +21,9 @@
 - **Zero-Internet Offline Survival:** Local-first first-aid modules and a proprietary 160-character cellular SMS compression protocol (`RG_SOS#...`) for transit alerts from absolute regional deadzones.
 - **Interactive Tamil Nadu Live Map:** Real-time leaflet GIS visualization mapping paramedic vehicles, critical traffic corridors, and hospital beds.
 
----
 
 ## 📂 Project Anatomy
 
-```text
 /
 ├── src/                          # Premium React 19 Frontend Components
 │   ├── components/
@@ -36,18 +42,21 @@
 ├── .github/workflows/ci.yml      # Live GitHub Actions YAML script
 ├── SETUP.md                      # Complete local installation & run documentation
 └── package.json                  # Dependencies configuration
-```
 
----
 
-## 🛡️ Live Verification & Compilation
 
-The code has been successfully verified, compiled, and linted under strict production standards.
-To run the application locally on a clean system, see [SETUP.md](./SETUP.md).
+## Tech Stack
+- **Frontend:** React, TypeScript
+- **AI Architecture:** Multi-agent orchestration, predictive analytics
 
----
+## Running Locally
 
-## 🏆 Judges' Evaluation Quick Links
-- **Interactive Tech Console:** Check `Live Topology` under the Network Tab.
-- **Offline Protocol Emulator:** Open `Offline Emergency Kit` from the sidebar navigation.
-- **AI Triage Processing:** Submit an incident report or upload a scene image inside the `Consumer SOS` view.
+git clone [https://github.com/sudhindra62/EmergencySOS-RoadGuardian.git](https://github.com/sudhindra62/EmergencySOS-RoadGuardian.git)
+cd EmergencySOS-RoadGuardian
+npm install
+npm run dev
+
+Configure any required API keys in your local environment file before triggering live agent flows.
+
+## Safety Note
+This project is an engineering prototype and does **not** replace official emergency dispatch services (e.g., 112). Always verify real-world emergency integration, reliability, and fail-safes before any field deployment.
